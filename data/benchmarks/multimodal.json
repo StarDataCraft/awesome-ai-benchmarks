@@ -785,6 +785,23 @@
     "data": "https://huggingface.co/datasets/ahmed-masry/ChartQAPro"
   },
   {
+    "name": "AICC Bench",
+    "domain": "multimodal",
+    "category": "Spoken dialogue and voice agents",
+    "date": "2026-12-18",
+    "org": "Sungguk Cha",
+    "maker": "community",
+    "description": "Voice assistants handle multi-turn calls and are scored on search decisions given prior evidence and spoken answer accuracy by a deadline.",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.30293",
+    "site": "https://sunggukcha.github.io/aicc-bench/",
+    "code": "https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts",
+    "data": "https://huggingface.co/datasets/sungguk/aicc-bench"
+  },
+  {
     "name": "Full-Duplex-Bench",
     "domain": "multimodal",
     "category": "Spoken dialogue and voice agents",
