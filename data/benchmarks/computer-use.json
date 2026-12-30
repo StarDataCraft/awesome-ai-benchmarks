@@ -1,5 +1,23 @@
 [
   {
+    "name": "TickCUA Boards",
+    "domain": "computer-use",
+    "category": "GUI grounding",
+    "date": "2026-12-28",
+    "org": "Sungguk Cha",
+    "maker": "community",
+    "description": "Agents must click the correct report within 600 ms in both alert orders on a reordered job list with identical final screens.",
+    "size": "2,048 test pairs on 512 lists",
+    "access": "open",
+    "status": "released",
+    "featured": false,
+    "agentic": true,
+    "paper": "https://arxiv.org/abs/2612.44286",
+    "site": "https://sunggukcha.github.io/tickcua/",
+    "code": "https://huggingface.co/sungguk/TickCUA-0.2M",
+    "data": "https://huggingface.co/datasets/sungguk/TickCUA-Boards"
+  },
+  {
     "name": "Euterpe",
     "domain": "computer-use",
     "category": "Scientific and creative software",
